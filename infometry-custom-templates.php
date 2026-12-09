@@ -55,6 +55,9 @@ require_once INFOMETRY_CT_PATH . 'includes/seo-fixes.php';
 /** Standalone lead form for the Conversa ads landing page (does not use WPForms). */
 require_once INFOMETRY_CT_PATH . 'includes/conversa-landing-form.php';
 
+// Modern mega-menu design for the theme's main menu (content still comes from Appearance → Menus).
+require_once INFOMETRY_CT_PATH . 'includes/mega-menu.php';
+
 /**
  * Keep the live homepage SEO metadata aligned across WordPress and common SEO plugins.
  */
